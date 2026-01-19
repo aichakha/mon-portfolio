@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Me Contacter</title>
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>Mon Portfolio</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="experiences.html">Expériences</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="projets.html">Projets</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="temoignage.html">Témoignage</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Contactez-moi</h2>
+            <p>
+                N'hésitez pas à me contacter pour toute question, proposition de stage,
+                projet collaboratif ou simplement pour échanger sur nos passions communes !
+            </p>
+        </section>
+
+        <div class="contact-container">
+            <!-- Formulaire de contact -->
+            <div class="contact-form-section">
+                <h3>Envoyez-moi un message</h3>
+
+                <div id="successMessage" class="success-message">
+                    ✓ Votre message a été envoyé avec succès ! Je vous répondrai dans les plus brefs délais.
+                </div>
+
+                <div id="errorMessage" class="error-message">
+                    ✗ Une erreur s'est produite. Veuillez vérifier vos informations.
+                </div>
+
+                <form id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="prenom">Prénom *</label>
+                            <input type="text" id="prenom" name="prenom" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="nom">Nom *</label>
+                            <input type="text" id="nom" name="nom" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telephone">Téléphone</label>
+                        <input type="tel" id="telephone" name="telephone" placeholder="+216 XX XXX XXX">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="sujet">Sujet *</label>
+                        <select id="sujet" name="sujet" required>
+                            <option value="">-- Sélectionnez un sujet --</option>
+                            <option value="stage">Proposition de stage</option>
+                            <option value="projet">Projet collaboratif</option>
+                            <option value="freelance">Mission freelance</option>
+                            <option value="question">Question technique</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="6" required
+                            placeholder="Votre message..."></textarea>
+                    </div>
+
+                    <button type="submit">Envoyer le message</button>
+                </form>
+            </div>
+
+            <!-- Informations de contact -->
+            <div class="contact-info-section">
+                <h3>Mes Coordonnées</h3>
+
+                <div class="info-item">
+                    <div class="info-icon">📧</div>
+                    <div class="info-content">
+                        <h3>Email</h3>
+                        <p><a href="mailto:kharrataicha84@gmail.com">kharrataicha84@gmail.com</a></p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">📱</div>
+                    <div class="info-content">
+                        <h3>Téléphone</h3>
+                        <p><a href="tel:+21624106470">+216 24 106 470</a></p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">📍</div>
+                    <div class="info-content">
+                        <h3>Adresse</h3>
+                        <p>Tunis, Tunisie</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">🎓</div>
+                    <div class="info-content">
+                        <h3>Établissement</h3>
+                        <p>Institut International de Technologie (IIT)</p>
+                        <p>1ère année Génie Informatique</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2025 Aicha Kharrat - Portfolio. Tous droits réservés.</p>
+        <p>Étudiante en IIT, Sfax</p>
+    </footer>
+    <script src="../js/contact.js"></script>
+</body>
+</html>
