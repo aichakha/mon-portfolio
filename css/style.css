@@ -369,6 +369,33 @@ footer p {
     section {
         padding: 1.5rem;
     }
+
+    /* Fix Contact Form & Info Overflow */
+    .contact-form-section,
+    .contact-info-section {
+        padding: 1rem;
+        flex-basis: 100%;
+        /* Force full width and allow shrinking */
+        min-width: 0;
+        /* Allow shrinking below content size if needed */
+    }
+
+    /* Fix Testimonials Pros/Cons Overflow */
+    .pros,
+    .cons {
+        padding: 1.5rem;
+    }
+
+    /* Ensure Inputs don't overflow */
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    textarea,
+    select {
+        width: 100%;
+        max-width: 100%;
+        /* Prevent overflowing parent */
+    }
 }
 
 @media (max-width: 480px) {
